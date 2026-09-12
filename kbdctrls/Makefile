@@ -42,7 +42,7 @@ $(BASE)30.elf: $(OFILES) $(SCAN30)
 	avr-gcc -Os -g -mmcu=$(MCU) -o $@ $(OFILES) $(SCAN30)
 
 scan30.o: scan.c
-	avr-gcc -DF_CPU=$(FREQ) -O3 -g -mmcu=$(MCU) -c -DREV30 $< -o $@
+	avr-gcc -DF_CPU=$(FREQ) -O3 -g -mmcu=$(MCU) -c -DBOARD=30 $< -o $@
 
 %.o: %.c
 	avr-gcc -DF_CPU=$(FREQ) -O3 -g -mmcu=$(MCU) -c $< -o $@
