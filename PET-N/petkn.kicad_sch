@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "a0727808-af70-4056-b2ee-ab828c2acfbd")
 	(paper "A4")
 	(title_block
@@ -73,9 +73,9 @@
 		)
 		(uuid "5ff403e4-db50-4e91-9042-affaa4c29fa4")
 	)
-	(text "RELEASES:\n* N-V1-R1 PCB Submitted 2020-12-18\n* N-V1-R2 PCB Updated 2021-03-31 \n* N-V3-R1 PCB Submitted 2025-10-11\n* PETN-3.1A 2026-01-30\n* PETN-3.1B 2026-04-05 (add orientation \n  markers for the LEDs)"
+	(text "RELEASES:\n* N-V1-R1 PCB Submitted 2020-12-18\n* N-V1-R2 PCB Updated 2021-03-31 \n* N-V3-R1 PCB Submitted 2025-10-11\n* PETN-3.1A 2026-01-30\n* PETN-3.1B 2026-04-05 (add orientation \n  markers for the LEDs)\n* PETN-3.2A 2026-09-18\n  - add JC9-JC12 to connect U7 for U7-only use\n  - add IRQ and NMI out"
 		(exclude_from_sim no)
-		(at 133.35 76.2 0)
+		(at 129.54 81.28 0)
 		(effects
 			(font
 				(size 2.0066 2.0066)
@@ -180,11 +180,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "3105255e-9d83-489e-9710-b7158ffedc39")
 		(property "Sheetname" "keys"
 			(at 185.42 97.0784 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -194,6 +196,8 @@
 		)
 		(property "Sheetfile" "keys.kicad_sch"
 			(at 185.42 108.5346 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -222,11 +226,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "517ec251-9cce-431a-9802-232702808e0f")
 		(property "Sheetname" "scanner"
 			(at 220.345 98.3484 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -236,6 +242,8 @@
 		)
 		(property "Sheetfile" "scanner.kicad_sch"
 			(at 220.345 109.1696 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -264,11 +272,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "6e2ccdbf-53c4-4588-b1e1-a06c6f77deee")
 		(property "Sheetname" "joystick"
 			(at 219.075 121.8434 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -278,6 +288,8 @@
 		)
 		(property "Sheetfile" "joystick.kicad_sch"
 			(at 219.075 132.0296 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -306,11 +318,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "95aaeaab-63e5-4fb9-8d18-1756295c9b54")
 		(property "Sheetname" "leds"
 			(at 256.54 98.9834 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -320,6 +334,8 @@
 		)
 		(property "Sheetfile" "leds.kicad_sch"
 			(at 256.54 109.1696 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -348,11 +364,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "a39429aa-8c2f-45e6-a7a0-8f38ed5853cf")
 		(property "Sheetname" "ledctrl"
 			(at 187.325 122.4784 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -362,6 +380,8 @@
 		)
 		(property "Sheetfile" "ledctrl.kicad_sch"
 			(at 187.325 130.7596 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -390,11 +410,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "ec43c8d3-5460-4a1b-a32f-0e2b09b685ff")
 		(property "Sheetname" "connector"
 			(at 255.905 121.8434 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -404,6 +426,8 @@
 		)
 		(property "Sheetfile" "connector.kicad_sch"
 			(at 255.905 130.7596 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
