@@ -9,3 +9,5 @@ clean:
 update:
 	git pull
 
+status:
+	git status
