@@ -1,6 +1,7 @@
 
 #include <string.h>
 
+#include "version.h"
 #include "scan.h"
 #include "kbdhw.h"
 #include "map.h"
@@ -15,7 +16,7 @@ static unsigned char rawvals[16];
 
 static unsigned char pot2[] = { 1, 2, 4, 8, 16, 32, 64, 128 };
 
-#ifdef REV30
+#ifdef SCAN_FIX
 static inline int fix_row_rev(int row) {
 	return row != 9 ? row + 1 : 0;
 }
@@ -24,8 +25,6 @@ static inline int fix_row_rev(int row) {
 	return row;
 }
 #endif
-
-static int lock = 0;
 
 // shift lock status
 static int lock = 0;
@@ -80,7 +79,7 @@ void kbd_scan(int *reset) {
 	int origshift = shift;
 	int origctrl = ctrl;
 
-	int slock = kbd_read(fix_row_rev(8)) & 0x08;
+	int slock = kbd_read(fix_row_rev(SLOCK_ROW)) & SLOCK_BIT;
 	check_res(slock, reset);
 	handle_slock(slock, &shift);
 
