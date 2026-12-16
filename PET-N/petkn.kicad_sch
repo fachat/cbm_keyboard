@@ -73,9 +73,21 @@
 		)
 		(uuid "5ff403e4-db50-4e91-9042-affaa4c29fa4")
 	)
-	(text "RELEASES:\n* N-V1-R1 PCB Submitted 2020-12-18\n* N-V1-R2 PCB Updated 2021-03-31 \n* N-V3-R1 PCB Submitted 2025-10-11\n* PETN-3.1A 2026-01-30\n* PETN-3.1B 2026-04-05 (add orientation \n  markers for the LEDs)\n* PETN-3.2A 2026-09-18\n  - add JC9-JC12 to connect U7 for U7-only use\n  - add IRQ and NMI out"
+	(text "CBM-KEYB-PETN-4.0A"
 		(exclude_from_sim no)
-		(at 129.54 81.28 0)
+		(at 232.664 169.672 0)
+		(effects
+			(font
+				(size 3.048 3.048)
+				(thickness 0.9)
+				(bold yes)
+			)
+		)
+		(uuid "6bf98fbf-eedd-49f4-ad4a-135b67c0b3f3")
+	)
+	(text "RELEASES:\n* N-V1-R1 PCB Submitted 2020-12-18\n* N-V1-R2 PCB Updated 2021-03-31 \n* N-V3-R1 PCB Submitted 2025-10-11\n* PETN-3.1A 2026-01-30\n* PETN-3.1B 2026-04-05 (add orientation \n  markers for the LEDs)\n* PETN-3.2A 2026-09-18 (unfinished)\n  - add JC9-JC12 to connect U7 for U7-only use\n  - add IRQ and NMI out\n* PETN-4.0A 2026-12-15\n  - Fix layout so fits into original PET with\n    original width keyboard frame"
+		(exclude_from_sim no)
+		(at 130.302 84.582 0)
 		(effects
 			(font
 				(size 2.0066 2.0066)
@@ -88,7 +100,7 @@
 	)
 	(text "(C) 2020, 2021 Steve J. Gray\n(C) 2025, 2026 André Fachat"
 		(exclude_from_sim no)
-		(at 248.92 182.118 0)
+		(at 251.46 183.388 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -145,9 +157,9 @@
 		)
 		(uuid "d5f1cd80-6d8a-4b77-b8fa-a9d8338a4843")
 	)
-	(text "CBM-KEYB-PETN-3.1B-20260405"
+	(text "CBM-KEYB-PETN-4.0A-20261215"
 		(exclude_from_sim no)
-		(at 230.124 173.228 0)
+		(at 235.712 175.768 0)
 		(effects
 			(font
 				(size 3.048 3.048)

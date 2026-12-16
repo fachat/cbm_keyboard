@@ -3595,6 +3595,18 @@
 		)
 		(uuid "aca032ff-75af-4ea3-908e-a8f350c1be3d")
 	)
+	(text "CBM-KEYB-PETN-4.0A"
+		(exclude_from_sim no)
+		(at 232.41 169.672 0)
+		(effects
+			(font
+				(size 3.048 3.048)
+				(thickness 0.9)
+				(bold yes)
+			)
+		)
+		(uuid "c8e7350b-c010-4b29-8be1-8cfcf0d0fd8f")
+	)
 	(junction
 		(at 144.78 45.085)
 		(diameter 0)

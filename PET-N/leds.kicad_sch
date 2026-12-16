@@ -501,6 +501,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "CBM-KEYB-PETN-4.0A"
+		(exclude_from_sim no)
+		(at 229.87 169.926 0)
+		(effects
+			(font
+				(size 3.048 3.048)
+				(thickness 0.9)
+				(bold yes)
+			)
+		)
+		(uuid "084c1cd1-bafe-4879-ae13-18af5a8fb76d")
+	)
 	(text "CBM-KEYB-PETN-3.1B-20260405"
 		(exclude_from_sim no)
 		(at 229.87 175.26 0)

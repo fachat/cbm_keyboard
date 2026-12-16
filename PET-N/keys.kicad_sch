@@ -872,6 +872,18 @@
 		)
 		(uuid "f419577d-a8e0-4e10-b908-14dccb5ffe9b")
 	)
+	(text "CBM-KEYB-PETN-4.0A"
+		(exclude_from_sim no)
+		(at 232.664 169.672 0)
+		(effects
+			(font
+				(size 3.048 3.048)
+				(thickness 0.9)
+				(bold yes)
+			)
+		)
+		(uuid "fca88833-283d-44a2-b81d-366a5b67e123")
+	)
 	(text "C"
 		(exclude_from_sim no)
 		(at 31.75 60.96 0)

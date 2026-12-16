@@ -3204,7 +3204,7 @@
 	)
 	(text "CBM-KEYB-PETN-3.1B-20260405"
 		(exclude_from_sim no)
-		(at 230.505 173.99 0)
+		(at 231.648 178.054 0)
 		(effects
 			(font
 				(size 3.048 3.048)
@@ -3297,7 +3297,7 @@
 	)
 	(text "(C) 2020, 2021 Steve J. Gray\n(C) 2025, 2026 André Fachat"
 		(exclude_from_sim no)
-		(at 249.301 182.88 0)
+		(at 249.682 186.69 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -3319,6 +3319,18 @@
 			(justify left bottom)
 		)
 		(uuid "8740f47f-de10-4fa9-a8f0-10a1782bdee8")
+	)
+	(text "CBM-KEYB-PETN-4.0A"
+		(exclude_from_sim no)
+		(at 230.886 171.45 0)
+		(effects
+			(font
+				(size 3.048 3.048)
+				(thickness 0.9)
+				(bold yes)
+			)
+		)
+		(uuid "aefe951d-4fa4-4445-b511-228e538dc073")
 	)
 	(text "Experimental /RES circuit:\n/RESOUT from kbd controller\ntriggers host reset only;\nhost reset resets kbd/led ctrl\nas well"
 		(exclude_from_sim no)

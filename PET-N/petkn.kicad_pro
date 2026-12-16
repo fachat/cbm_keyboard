@@ -271,6 +271,14 @@
           ""
         ],
         [
+          "copper_edge_clearance|161694800|140206500|b0dec56e-da3f-4150-b67b-26270367515f|7bf13770-51f9-4f63-82b8-8790166b73e9",
+          ""
+        ],
+        [
+          "copper_edge_clearance|161694800|141706500|b0dec56e-da3f-4150-b67b-26270367515f|6a452468-a358-46e2-af20-6dfcd1dc898f",
+          ""
+        ],
+        [
           "copper_edge_clearance|162846800|101340500|ab94e079-9e0a-4e92-ad1b-a97426c90c1e|e9caddb5-12da-4707-ab72-16fa8651178a",
           ""
         ],
@@ -284,6 +292,14 @@
         ],
         [
           "copper_edge_clearance|164018800|65640500|560a2d7b-5275-4e48-9092-7bc70b72db65|4611047e-d22c-4269-81af-40bee6227919",
+          ""
+        ],
+        [
+          "copper_edge_clearance|165094800|139306500|9c08204f-2be9-49da-b84b-df52e3ef3cd3|f6b573e1-fcee-4a4a-acff-120cd38f14b9",
+          ""
+        ],
+        [
+          "copper_edge_clearance|165094800|140806500|9c08204f-2be9-49da-b84b-df52e3ef3cd3|197deac8-2bb1-47a7-a2d7-684b2c9c26a2",
           ""
         ],
         [
@@ -743,18 +759,6 @@
           ""
         ],
         [
-          "copper_edge_clearance|64196800|103740500|462566be-6143-406a-bcac-43f05166b676|4b220b27-b485-43c0-a15d-ae11a9077a77",
-          ""
-        ],
-        [
-          "copper_edge_clearance|67596800|101340500|af3b0152-a451-4746-8a7b-82484dc1acdf|543109c6-0747-4482-8ccb-07195eb69443",
-          ""
-        ],
-        [
-          "copper_edge_clearance|67596800|102840500|af3b0152-a451-4746-8a7b-82484dc1acdf|5dc4cf50-4e04-43f7-a3e2-bdf440e1bfb5",
-          ""
-        ],
-        [
           "copper_edge_clearance|68768800|64140500|d5439dad-74a2-4890-b750-a256d49a5413|77801316-4bae-4383-aa88-b2a2cefa9a95",
           ""
         ],
@@ -824,10 +828,6 @@
         ],
         [
           "copper_edge_clearance|87818800|65640500|da015715-bb7a-47b7-9880-63066e4b8dd1|deb15d94-a03d-49de-906f-7d0e088f4101",
-          ""
-        ],
-        [
-          "copper_edge_clearance|87882300|140340500|49362df6-1da4-4436-85f7-591927915bc7|6e273714-723d-4874-840d-905ca5be0525",
           ""
         ],
         [
@@ -1522,7 +1522,7 @@
         "uuid": "a0727808-af70-4056-b2ee-ab828c2acfbd"
       }
     ],
-    "used_designators": "JC9-12",
+    "used_designators": "R6-9,U10,#PWR46-49,J2-3,D84-86,JC9-12",
     "variants": []
   },
   "sheets": [

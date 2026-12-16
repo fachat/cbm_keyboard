@@ -1,8 +1,8 @@
 {
   "board": {
-    "active_layer": 7,
+    "active_layer": 0,
     "active_layer_preset": "",
-    "auto_track_width": false,
+    "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [],
     "high_contrast_mode": 0,
@@ -19,16 +19,16 @@
     "ratsnest_display_mode": 0,
     "selection_filter": {
       "dimensions": false,
-      "footprints": false,
-      "graphics": true,
+      "footprints": true,
+      "graphics": false,
       "keepouts": false,
       "lockedItems": false,
       "otherItems": false,
       "pads": false,
-      "text": true,
+      "text": false,
       "tracks": true,
-      "vias": false,
-      "zones": true
+      "vias": true,
+      "zones": false
     },
     "visible_items": [
       "vias",
@@ -46,8 +46,8 @@
       "drc_warnings",
       "shapes"
     ],
-    "visible_layers": "00000000_00000000_0fffffff_5ff5fffd",
-    "zone_display_mode": 0
+    "visible_layers": "00000000_00000000_0fffffff_fff7ffdf",
+    "zone_display_mode": 1
   },
   "git": {
     "integration_disabled": false,

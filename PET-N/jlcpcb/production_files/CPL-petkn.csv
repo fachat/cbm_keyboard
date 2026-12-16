@@ -3,8 +3,8 @@ C1,100u,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,165.493799,-83.849627,0.0,bo
 C10,100n,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,197.678198,-136.668872,90.0,bottom
 C11,100n,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,181.473041,-136.818022,90.0,bottom
 C12,100n,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,299.631601,-92.896089,180.0,bottom
-C13,100n,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,118.078225,-137.114808,90.0,bottom
-C14,100n,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,135.955247,-136.598762,90.0,bottom
+C13,100n,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,117.856,-135.128,90.0,bottom
+C14,100n,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,135.95,-132.7625,90.0,bottom
 C15,100u,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,279.898784,-141.3482,180.0,bottom
 C16,100u,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,291.436268,-58.524627,270.0,bottom
 C17,100n,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,279.943214,-138.684,180.0,bottom
@@ -112,14 +112,46 @@ D79,1N4448,D_SOD-323_HandSoldering,300.835,-79.11,270.0,bottom
 D8,1N4448,D_SOD-323_HandSoldering,72.76,-111.675,0.0,bottom
 D80,1N4448,D_SOD-323_HandSoldering,312.615,-116.475,90.0,bottom
 D81,1N4448,D_SOD-323_HandSoldering,312.725,-112.225,90.0,bottom
+D82,1N4448,D_SOD-323_HandSoldering,108.458,-75.692,0.0,bottom
+D83,1N4448,D_SOD-323_HandSoldering,251.968,-59.944,0.0,bottom
+D84,LED,LED_D3.0mm_Clear,298.718,-133.35,90.0,top
+D85,LED,LED_D3.0mm_Clear,288.318,-133.35,90.0,top
+D86,LED,LED_D3.0mm_Clear,309.118,-133.35,90.0,top
 D9,1N4448,D_SOD-323_HandSoldering,63.51,-92.625,0.0,bottom
 J4,AVR-ISP-6,IDC-Header_2x03_P2.54mm_Vertical,303.779,-63.4905,90.0,top
 J7,AVR-ISP-6,IDC-Header_2x03_P2.54mm_Vertical,307.8575,-79.751,0.0,top
-R1,2k2,R_0603_1608Metric,133.245,-136.755,90.0,bottom
-R2,2k2,R_0603_1608Metric,131.235,-136.755,90.0,bottom
+JC1,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,191.152337,-69.94289,90.0,bottom
+JC10,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,180.086,-119.132,0.0,bottom
+JC11,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,180.086,-122.682,0.0,bottom
+JC12,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,180.086,-112.014,0.0,bottom
+JC2,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,193.958735,-70.031992,90.0,bottom
+JC3,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,196.828864,-69.921126,90.0,bottom
+JC4,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,199.5,-69.85,270.0,bottom
+JC5,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,254.833686,-122.109784,90.0,bottom
+JC6,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,202.321896,-73.500159,90.0,bottom
+JC7,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,222.089282,-68.924681,90.0,bottom
+JC8,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,225.899289,-68.916651,90.0,bottom
+JC9,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,180.086,-115.582,0.0,bottom
+JP1,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,80.038307,-61.210188,180.0,bottom
+JP10,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,50.932167,-131.914352,0.0,top
+JP11,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,50.932167,-136.258901,0.0,top
+JP2,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,80.038307,-57.660188,180.0,bottom
+JP3,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,46.79178,-130.625782,0.0,top
+JP4,SolderJumper_3_Bridged12,SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm_NumberLabels,57.314925,-133.738723,90.0,top
+JP5,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,290.175,-114.525,0.0,bottom
+JP6,SolderJumper_3_Bridged12,SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm_NumberLabels,64.008,-133.858,90.0,top
+JP7,SolderJumper_3_Bridged12,SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm_NumberLabels,69.342,-133.714146,90.0,top
+JP8,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,46.79178,-136.190146,0.0,top
+JP9,SolderJumper_2_Bridged,SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,46.79178,-133.400044,0.0,top
+R1,2k2,R_0603_1608Metric,133.239753,-132.918738,90.0,bottom
+R2,2k2,R_0603_1608Metric,131.229753,-132.918738,90.0,bottom
 R3,10k,R_0603_1608Metric,290.345,-117.555,180.0,bottom
 R4,10k,R_0603_1608Metric,314.705,-116.32,270.0,bottom
 R5,10k,R_0603_1608Metric,314.705,-112.16,270.0,bottom
+R6,10k,R_0603_1608Metric,118.618,-141.224,90.0,bottom
+R7,390,R_0603_1608Metric,127.762,-140.462,90.0,bottom
+R8,390,R_0603_1608Metric,131.826,-140.462,90.0,bottom
+R9,390,R_0603_1608Metric,123.698,-140.462,90.0,bottom
 SW1,"KP ""=""",SW_Cherry_MX_1.00u_PCB_with_RGB_LED,381.381,-135.7562,0.0,top
 SW10,"KP ""0""",SW_Cherry_MX_1.00u_PCB_with_RGB_LED,324.231,-135.7562,0.0,top
 SW11,R SHIFT,SW_Cherry_MX_2.00u_PCB_with_RGB_LED,275.501,-117.649,0.0,top
@@ -171,7 +203,7 @@ SW56,"""W""",SW_Cherry_MX_1.00u_PCB_with_RGB_LED,80.137,-78.5935,0.0,top
 SW57,"KP ""9""",SW_Cherry_MX_1.00u_PCB_with_RGB_LED,362.331,-78.6062,0.0,top
 SW58,"KP ""7""",SW_Cherry_MX_1.00u_PCB_with_RGB_LED,324.231,-78.6062,0.0,top
 SW59,U ARROW,SW_Cherry_MX_1.00u_PCB_with_RGB_LED,251.587,-78.5935,0.0,top
-SW6,SPACE,SW_Cherry_MX_6.25u_PCB_with_RGB_LED,163.538,-136.684,0.0,top
+SW6,SPACE,SW_Cherry_MX_6.25u_PCB_with_RGB_LED,163.538,-136.55,0.0,top
 SW60,"""O""",SW_Cherry_MX_1.00u_PCB_with_RGB_LED,213.487,-78.5935,0.0,top
 SW61,"""U""",SW_Cherry_MX_1.00u_PCB_with_RGB_LED,175.387,-78.5935,0.0,top
 SW62,"""T""",SW_Cherry_MX_1.00u_PCB_with_RGB_LED,137.287,-78.5935,0.0,top
@@ -196,13 +228,13 @@ SW79,"""#""",SW_Cherry_MX_1.00u_PCB_with_RGB_LED,89.662,-59.5435,0.0,top
 SW8,OFF/RVS,SW_Cherry_MX_1.50u_PCB_with_RGB_LED,37.2745,-78.5935,0.0,top
 SW80,"""!""",SW_Cherry_MX_1.00u_PCB_with_RGB_LED,51.562,-59.5435,0.0,top
 SW9,"KP ""-""",SW_Cherry_MX_1.00u_PCB_with_RGB_LED,362.331,-135.7562,0.0,top
-U1,LSF0204Q,TSSOP-14_4.4x5mm_P0.65mm,125.218325,-136.989526,180.0,bottom
-U2,ATmega32A-A,TQFP-44_10x10mm_P0.8mm,268.960718,-137.226713,270.0,bottom
+U1,LSF0204Q,TSSOP-14_4.4x5mm_P0.65mm,125.05,-133.95,90.0,bottom
+U10,74LS06,SOIC-14_3.9x8.7mm_P1.27mm,108.95,-135.3775,270.0,bottom
+U2,ATmega32A-A,TQFP-44_10x10mm_P0.8mm,268.960718,-137.226713,180.0,bottom
 U3,74HCT85,SO-16_3.9x9.9mm_P1.27mm,204.940509,-136.65106,180.0,bottom
 U4,74LS174,SO-16_3.9x9.9mm_P1.27mm,142.890729,-136.390708,180.0,bottom
-U5,~,THB Miniature Thumbstick THB001P,303.3665,-132.333,180.0,top
 U6,74LS174,SO-16_3.9x9.9mm_P1.27mm,188.294127,-136.693029,180.0,bottom
 U7,74LS145,SO-16_3.9x9.9mm_P1.27mm,220.098129,-136.504477,180.0,bottom
-U8,ATmega32A-A,TQFP-44_10x10mm_P0.8mm,309.621671,-97.553716,270.0,bottom
-U9,74HCT00,SOIC-14_3.9x8.7mm_P1.27mm,305.01,-114.525,270.0,bottom
+U8,ATmega32A-A,TQFP-44_10x10mm_P0.8mm,309.621671,-97.553716,180.0,bottom
+U9,74HCT00,SOIC-14_3.9x8.7mm_P1.27mm,305.01,-114.525,180.0,bottom
 Y1,ASE-xxxMHz,Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm,280.0,-132.223954,0.0,bottom
